@@ -85,12 +85,16 @@ The schema contains four entities: `users`, `cleaners`, `services`, and `booking
 
 Execute the cases in `docs/TEST_PLAN.md`. Record browser screenshots, database screenshots and PHP error-log results in a submitted demo or PDF.
 ## INVALID LOGIN VALIDATION
+
  <img width="959" height="427" alt="email error on login" src="https://github.com/user-attachments/assets/25986415-b4c7-4585-a121-2b6c72465f67" />
  ## CSS PATH ERRORS
+ 
  <img width="605" height="476" alt="css error" src="https://github.com/user-attachments/assets/3914419f-a25e-4629-a90f-050a98a4345c" />
  ## REGISTER FAILED
+ 
  <img width="356" height="356" alt="register failed" src="https://github.com/user-attachments/assets/a3450429-0e3a-46e8-bb9a-84a267dd712e" />
  ## LOGIN PASSES OR SUCCESS
+ 
  <img width="736" height="366" alt="login succes ful" src="https://github.com/user-attachments/assets/9e475b73-4a91-401d-a121-e0389a41c2e4" />
 
 
