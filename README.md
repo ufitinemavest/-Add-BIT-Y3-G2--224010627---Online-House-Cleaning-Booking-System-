@@ -84,6 +84,9 @@ The schema contains four entities: `users`, `cleaners`, `services`, and `booking
 ## Test Evidence
 
 Execute the cases in `docs/TEST_PLAN.md`. Record browser screenshots, database screenshots and PHP error-log results in a submitted demo or PDF.
+ ###INVALID LOGIN VALIDATION###
+ <img width="959" height="427" alt="email error on login" src="https://github.com/user-attachments/assets/25986415-b4c7-4585-a121-2b6c72465f67" />
+
 
 ## Submission
 
