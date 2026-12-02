@@ -96,6 +96,22 @@ Execute the cases in `docs/TEST_PLAN.md`. Record browser screenshots, database s
  ## LOGIN PASSES OR SUCCESS
  
  <img width="736" height="366" alt="login succes ful" src="https://github.com/user-attachments/assets/9e475b73-4a91-401d-a121-e0389a41c2e4" />
+ ##SERVICES FAILED
+ <img width="362" height="322" alt="service failed" src="https://github.com/user-attachments/assets/10d63410-5520-45c3-a0da-c315e1af1901" />
+## SERVICES ADDED
+ <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/bcc7f31c-1592-45c2-bbbe-12d85434dcc6" />
+ CLEANERS FAILED
+ <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/bdb3d6ae-f280-45aa-9a95-6b22fac643bf" />
+CLEANER ADDED
+<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/cc9df5aa-e07f-4623-a6a1-45df60fe6eb8" />
+BOOKING SUCCESFUL
+<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/dbcc044b-19ef-4c7e-a31b-2b769161a41f" />
+BOOKING FAILED
+<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/114920f5-5a67-4a00-a9a6-df12ce21854c" />
+
+
+
+
 
 
 
