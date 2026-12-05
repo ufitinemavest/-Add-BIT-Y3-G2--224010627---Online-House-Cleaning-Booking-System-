@@ -106,8 +106,10 @@ CLEANER ADDED
 <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/cc9df5aa-e07f-4623-a6a1-45df60fe6eb8" />
 BOOKING SUCCESFUL
 <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/dbcc044b-19ef-4c7e-a31b-2b769161a41f" />
-BOOKING FAILED
-<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/114920f5-5a67-4a00-a9a6-df12ce21854c" />
+BOOKING FAILED PATH
+<img width="353" height="416" alt="booking failure" src="https://github.com/user-attachments/assets/31112b74-e0bd-44b7-a5b9-524ba8f81c57" />
+
+
 
 
 
