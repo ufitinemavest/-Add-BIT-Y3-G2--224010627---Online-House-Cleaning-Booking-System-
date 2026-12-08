@@ -90,22 +90,31 @@ Execute the cases in `docs/TEST_PLAN.md`. Record browser screenshots, database s
  ## CSS PATH ERRORS
  
  <img width="605" height="476" alt="css error" src="https://github.com/user-attachments/assets/3914419f-a25e-4629-a90f-050a98a4345c" />
- ## REGISTER FAILED
+ ## REGISTER FAILED PATH
+ <img width="356" height="356" alt="register failed" src="https://github.com/user-attachments/assets/db9b7d29-188b-465f-bb85-6179a501ba9e" />
+
+ ## LOGIN  HAPPY PATH OR SUCCESS
+ <img width="736" height="366" alt="login succes ful" src="https://github.com/user-attachments/assets/39d94db6-a8bb-466a-b8c0-f55f982370f1" />
+
  
- <img width="356" height="356" alt="register failed" src="https://github.com/user-attachments/assets/a3450429-0e3a-46e8-bb9a-84a267dd712e" />
- ## LOGIN PASSES OR SUCCESS
+ ##SERVICES FAILED PATH
+ <img width="362" height="322" alt="service failed" src="https://github.com/user-attachments/assets/234ff4e1-6a95-48dd-ba14-261a5679b61b" />
+
+
+## SERVICES  HAPPY PATH
+ <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/2a53a1c1-b708-4798-a0d8-b8fd67bd5117" />
+
+ CLEANERS FAILED PATH
+ <img width="375" height="340" alt="cleaners fail" src="https://github.com/user-attachments/assets/0afa0e5d-675d-491d-8e29-835bb9e6b36f" />
+
  
- <img width="736" height="366" alt="login succes ful" src="https://github.com/user-attachments/assets/9e475b73-4a91-401d-a121-e0389a41c2e4" />
- ##SERVICES FAILED
- <img width="362" height="322" alt="service failed" src="https://github.com/user-attachments/assets/10d63410-5520-45c3-a0da-c315e1af1901" />
-## SERVICES ADDED
- <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/bcc7f31c-1592-45c2-bbbe-12d85434dcc6" />
- CLEANERS FAILED
- <img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/bdb3d6ae-f280-45aa-9a95-6b22fac643bf" />
-CLEANER ADDED
-<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/cc9df5aa-e07f-4623-a6a1-45df60fe6eb8" />
-BOOKING SUCCESFUL
-<img width="794" height="346" alt="sevice added" src="https://github.com/user-attachments/assets/dbcc044b-19ef-4c7e-a31b-2b769161a41f" />
+CLEANER HAPPY PATH
+<img width="845" height="346" alt="cleaner added" src="https://github.com/user-attachments/assets/639af12c-ab8c-4dd6-96ca-0fe17f834605" />
+
+
+BOOKING HAPPY PATH
+<img width="923" height="373" alt="booking success ful" src="https://github.com/user-attachments/assets/9ae0def8-0f9b-4feb-aa32-fc85e3848df3" />
+
 BOOKING FAILED PATH
 <img width="353" height="416" alt="booking failure" src="https://github.com/user-attachments/assets/31112b74-e0bd-44b7-a5b9-524ba8f81c57" />
 
